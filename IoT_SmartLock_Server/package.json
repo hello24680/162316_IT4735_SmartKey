@@ -1,0 +1,36 @@
+{
+  "name": "iot_server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon src/app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tensorflow/tfjs-backend-webgl": "^4.22.0",
+    "@tensorflow/tfjs-node": "^4.22.0",
+    "bcrypt": "^5.1.1",
+    "canvas": "^3.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-jwt": "^8.5.1",
+    "face-api.js": "^0.22.2",
+    "mongoose": "^8.9.2",
+    "mqtt": "^5.10.3",
+    "multer": "^1.4.5-lts.1",
+    "nodemon": "^3.1.9"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EnmutsubiKami/IoT_SmartLock_Server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EnmutsubiKami/IoT_SmartLock_Server/issues"
+  },
+  "homepage": "https://github.com/EnmutsubiKami/IoT_SmartLock_Server#readme",
+  "description": ""
+}
